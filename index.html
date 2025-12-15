@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Function Playground</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>JavaScript Function Playground</h1>
+
+<div class="panel">
+    <h2>1. Function Types</h2>
+    <button onclick="testDeclaration()">Function Declaration</button>
+    <button onclick="testExpression()">Function Expression</button>
+    <button onclick="testArrow()">Arrow Function</button>
+</div>
+
+<div class="panel">
+    <h2>2. this Behavior</h2>
+    <button onclick="normalThis()">Normal Function</button>
+    <button onclick="arrowThis()">Arrow Function</button>
+</div>
+
+<div class="panel">
+    <h2>3. Parameters</h2>
+    <button onclick="defaultParams()">Default Parameters</button>
+    <button onclick="restParams(1,2,3,4)">Rest Parameters</button>
+</div>
+
+<div class="panel">
+    <h2>4. Callbacks</h2>
+    <button onclick="runCallback()">Run Callback</button>
+</div>
+
+<div class="panel">
+    <h2>5. IIFE</h2>
+    <button onclick="runIIFE()">Run IIFE</button>
+</div>
+
+<pre id="output"></pre>
+
+<script src="script.js"></script>
+</body>
+</html>

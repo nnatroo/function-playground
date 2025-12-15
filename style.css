@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.panel {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+pre {
+    background: #111;
+    color: #0f0;
+    padding: 10px;
+    min-height: 100px;
+}
