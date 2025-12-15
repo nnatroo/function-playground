@@ -4,6 +4,10 @@ function log(message) {
     output.textContent += message + "\n";
 }
 
+output.addEventListener("click", function () {
+    console.log("Clicked!");
+})
+
 /* 1. FUNCTION TYPES */
 
 // Function Declaration
